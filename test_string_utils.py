@@ -9,4 +9,4 @@ def test_is_palindrome():
     assert is_palindrome("Radar") is True
 
 def test_is_not_palindrome():
-assert is_palindrome("github") is False
+    assert is_palindrome("github") is False
