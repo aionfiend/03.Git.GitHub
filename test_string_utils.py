@@ -1,4 +1,4 @@
-from string_utils import reverse_string, is-palindrome
+from string_utils import reverse_string, is_palindrome
 
 def test_reverse_string():
     assert reverse_string("hello") == "olleh"
