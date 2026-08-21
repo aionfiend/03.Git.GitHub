@@ -1,5 +1,5 @@
 def reverse_string(text):
-    return text[::1]
+    return text[::-1]
 
 def is_palindrome(text):
     clean_text = text.replace(" ", " ").lower()
