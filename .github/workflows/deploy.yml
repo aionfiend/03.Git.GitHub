@@ -15,13 +15,13 @@ permissions:
 #Разрешить только одну сборку за раз
 concurrency:
   group: "pages"
-  cancel-in-progress: fales
+  cancel-in-progress: false
 
 jobs:
   deploy:
     environment:
       name: github-pages
-      url: ${{ step.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
       #Копируем файлы в робота
