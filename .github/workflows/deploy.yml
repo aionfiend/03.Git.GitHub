@@ -15,11 +15,11 @@ permissions:
 #Разрешить только одну сборку за раз
 concurrency:
   group: "pages"
-  cansel-in-progres: fales
+  cansel-in-progress: fales
 
 jobs:
   deploy:
-    enviroment:
+    environment:
       name: github-pages
       url: ${{ step.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
@@ -33,7 +33,7 @@ jobs:
       uses: actions/configure-pages@v4
 
       #Загрузка файлов сайта в архив
-    - name: Upload aetifact
+    - name: Upload artifact
       uses: actions/upload-artifact@v3
       with:
         path: '.'
