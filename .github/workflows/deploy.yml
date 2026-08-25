@@ -15,7 +15,7 @@ permissions:
 #Разрешить только одну сборку за раз
 concurrency:
   group: "pages"
-  cansel-in-progress: fales
+  cancel-in-progress: fales
 
 jobs:
   deploy:
