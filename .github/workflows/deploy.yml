@@ -30,15 +30,15 @@ jobs:
 
       #Настройка GitHub Pages
     - name: Setup Pages
-      uses: actions/configure-pages@v4
+      uses: actions/configure-pages@v5
 
       #Загрузка файлов сайта в архив
     - name: Upload artifact
-      uses: actions/upload-artifact@v3
+      uses: actions/upload-pages-artifact@v3
       with:
         path: '.'
 
       #Публикация архива на сервере GitHub Pages
     - name: Deploy to GitHub Pages
       id: deployment
-      uses: actions/deploy=pages@v4
+      uses: actions/deploy-pages@v4
